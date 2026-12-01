@@ -72,3 +72,7 @@ ul.tight li{margin:6px 0}
 .nx-page .roster .card.amb h3{margin:0 0 4px}
 .nx-page .roster .card.amb p{margin:0}
 .nx-page .roster .card.amb .amb-role{font-size:13px;color:#737373;text-transform:uppercase;letter-spacing:.06em;margin-top:8px}
+/* full-width photo banner, consistent with Ambassador Program */
+.nx-banner{background:url('/assets/media/82c742_ac55f3218eac480c9ecac33ad467ab32~mv2.jpg') center 35%/cover no-repeat;min-height:300px;display:flex;align-items:center;justify-content:center;text-align:center;padding:48px 20px;margin:0 0 8px}
+.nx-banner h1{font:normal normal normal 56px/1.15 dinneuzeitgroteskltw01-_812426,'open sans',Arial,sans-serif;color:#fff;margin:0;letter-spacing:.02em;max-width:980px;text-align:center;text-transform:none}
+@media(max-width:760px){.nx-banner{min-height:180px;padding:28px 16px}.nx-banner h1{font-size:34px}}
