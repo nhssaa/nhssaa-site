@@ -67,7 +67,7 @@ ul.tight li{margin:6px 0}
 .nx-page .card.sponsor-slot{border:2px dashed #d9d9d9;background:#fafafa}
 .nx-page .card.sponsor-slot h3{color:#9a9a9a}
 .nx-page .roster .card.amb{padding:0;overflow:hidden}
-.nx-page .roster .card.amb img{width:100%;aspect-ratio:355/312;object-fit:cover;display:block}
+.nx-page .roster .card.amb img{width:100%;aspect-ratio:355/312;object-fit:contain;display:block}
 .nx-page .roster .card.amb .amb-t{padding:16px 18px 18px}
 .nx-page .roster .card.amb h3{margin:0 0 4px}
 .nx-page .roster .card.amb p{margin:0}
