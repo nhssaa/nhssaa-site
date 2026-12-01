@@ -25,7 +25,4 @@ li.wixui-dropdown-menu__item>ul>li>a:hover{background:#f2f2f2}
 li.wixui-dropdown-menu__item:hover>ul,
 li.wixui-dropdown-menu__item:focus-within>ul,
 li.wixui-dropdown-menu__item.dd-open>ul{display:block !important}
-li.wixui-dropdown-menu__item>button.H4AHlN{
-  clip-path:none;position:static;width:14px;height:14px;margin-left:2px;
-  transform:none;cursor:pointer;background:none;border:0;padding:0;vertical-align:middle;
-}
+li.wixui-dropdown-menu__item>button.H4AHlN{cursor:pointer}
