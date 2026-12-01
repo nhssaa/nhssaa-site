@@ -29,3 +29,5 @@ li.wixui-dropdown-menu__item>button.H4AHlN{cursor:pointer}
 /* let dropdown panels escape the clipped Wix nav container; hide the Wix overflow 'More' item it reveals */
 .MV6Z4B.H5oXMS{overflow:visible !important}
 li[id$="__more__"]{display:none !important}
+/* hero/gallery letterbox: show page white behind object-fit:contain images instead of near-black */
+.pro-gallery .gallery-item-container > div { background-color:#fff !important; }
