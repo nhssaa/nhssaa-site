@@ -95,3 +95,39 @@ window.__nhssaaTS=function(){while(window.__nhssaaTSQueue.length){var q=window._
   function init(){document.querySelectorAll('form.wixui-form').forEach(wire);}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
+
+/* === Desktop nav dropdowns (restored from Wix behavior, Nov 30 2026) === */
+(function(){
+  function closeAll(except){
+    document.querySelectorAll('li.wixui-dropdown-menu__item.dd-open').forEach(function(li){
+      if(li===except)return;
+      li.classList.remove('dd-open');
+      var ul=li.querySelector('ul');if(ul)ul.setAttribute('aria-hidden','true');
+      var a=li.querySelector('a[aria-haspopup]');if(a)a.setAttribute('aria-expanded','false');
+    });
+  }
+  function initDropdowns(){
+    document.querySelectorAll('li.wixui-dropdown-menu__item').forEach(function(li){
+      var ul=li.querySelector(':scope>ul');if(!ul)return;
+      var link=li.querySelector(':scope>a');
+      var btn=li.querySelector(':scope>button.H4AHlN');
+      function setOpen(open){
+        li.classList.toggle('dd-open',open);
+        ul.setAttribute('aria-hidden',open?'false':'true');
+        if(link)link.setAttribute('aria-expanded',open?'true':'false');
+      }
+      li.addEventListener('mouseenter',function(){closeAll(li);setOpen(true);});
+      li.addEventListener('mouseleave',function(){setOpen(false);});
+      if(btn)btn.addEventListener('click',function(e){
+        e.preventDefault();e.stopPropagation();
+        var open=!li.classList.contains('dd-open');
+        closeAll(li);setOpen(open);
+      });
+      if(link)link.addEventListener('keydown',function(e){
+        if(e.key==='ArrowDown'){e.preventDefault();setOpen(true);var f=ul.querySelector('a');if(f)f.focus();}
+      });
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initDropdowns);else initDropdowns();
+  document.addEventListener('click',function(){closeAll(null);});
+})();
